@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang CV/Portfolio Nguyễn Hoàng Tuấn</title>
+    
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tải Font Awesome cho icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tải Google Font (Be Vietnam Pro) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tải thư viện Spline Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.38/build/spline-viewer.js"></script>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="dark:bg-gray-900">
+
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-6 lg:p-8">
+        <!-- PHẦN HEADER PROFILE -->
+        <div class="profile-card rounded-2xl shadow-lg overflow-hidden">
+            <!-- SỬA LỖI: Thay thế đường dẫn cục bộ bằng URL công khai -->
+            <div class="h-48 bg-cover bg-center" style="background-image: url('./Picture/maxresdefault.jpg')"></div>
+            
+            <!-- Thông tin chính -->
+            <div class="p-8 text-xs -mt-16">
+                <!-- SỬA LỖI: Thay thế đường dẫn cục bộ bằng URL công khai -->
+                <img class="h-36 w-36 rounded-full border-4 border-white dark:border-gray-800 object-cover shadow-lg" 
+                     src="./Picture/Ảnh_đại_diện.jpg" 
+                     alt="Ảnh đại diện"
+                     onerror="this.onerror=null;this.src='https://placehold.co/256x256/e2e8f0/64748b?text=Ảnh';">
+                     <br>
+                     <h1 class="profile-title text-4xl font-bold text-center">Portofolio</h1>
+                     <br>
+                 <p class="text-base text-gray-500 dark:text-gray-400"><b>NAME:</b> Nguyễn Hoàng Tuấn</p>
+                 <p class="text-sm">_____________________________________________________________________________</p>
+                <p class="text-base text-gray-500 dark:text-gray-400"><b>SCHOOL: </b>  The HUS High School for the Gifted, VNU University of Science, Vietnam National University</p>
+                 <p class="text-sm">_____________________________________________________________________________</p>
+                <p class="text-base text-gray-500 dark:text-gray-400"><b>HOBBY:  </b>Ping pong, Reading, Martial art </p>
+                 <p class="text-sm">_____________________________________________________________________________</p>
+                 <p class="text-base text-gray-500 dark:text-gray-400"><b>DESIRE:  </b>Study pharmaceutical sciences in Japan to contribute to future medical innovation.</p>
+                 <p class="text-sm">_____________________________________________________________________________</p>
+                 <p class="text-base text-gray-500 dark:text-gray-400"><b>TAGLINE:  </b>Future pharmaceutical researcher dedicated to solving real-world health challenges</p>
+                 <p class="text-sm">_____________________________________________________________________________</p>
+                <div class="mt-6 flex justify-center gap-4">
+                    <a href="https://www.facebook.com/nguyen.tuan.381156/" target="_blank" rel="noopener noreferrer" class="inline-block bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 text-white font-semibold py-2 px-6 rounded-full shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                        <i class="fas fa-user-plus mr-2"></i> Follow
+                    </a>
+                    <!-- SỬA LỖI: Sửa lại định dạng email -->
+                    <a href="mailto:nguyentokky@example.com" class="inline-block bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white font-semibold py-2 px-6 rounded-full shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                        <i class="fas fa-envelope mr-2"></i> Message
+                    </a>
+                </div>
+                <br>
+                <br>
+                 <p class=" text-center text-sm text-gray-500 dark:text-gray-400 -mt6">I aspire to become a pharmaceutical professional committed to advancing a healthier, more sustainable, and patient-centered future</p>
+                 
+            </div>
+
+
+<div class="border-t border-gray-200 dark:border-gray-700">
+<nav class="page-nav py-2">
+<a href="timeline.html" class="px-4 py-3 font-medium text-gray-700 hover:text-emerald-600"><i class="fas fa-stream mr-2"></i>Timeline</a>
+<a href="photos.html" class="px-4 py-3 font-medium text-gray-700 hover:text-emerald-600"><i class="fas fa-images mr-2"></i>Picture</a>
+<a href="videos.html" class="px-4 py-3 font-medium text-gray-700 hover:text-emerald-600"><i class="fas fa-video mr-2"></i>Video</a>
+<a href="3d-models.html" class="px-4 py-3 font-medium text-gray-700 hover:text-emerald-600"><i class="fas fa-cubes mr-2"></i>3D</a>
+<div class="relative group">
+  <button class="px-4 py-3 font-medium text-gray-700 hover:text-emerald-600"><i class="fas fa-trophy mr-2"></i>Archivement<i class="fas fa-caret-down ml-1"></i></button>
+  <div class="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:flex bg-white rounded-lg shadow-lg border border-emerald-100 z-50 whitespace-nowrap">
+    <a href="present.html" class="px-4 py-3 text-sm text-gray-700 hover:bg-emerald-50 hover:text-emerald-600"><i class="fas fa-video mr-1"></i>Present</a>
+    <a href="memory.html" class="px-4 py-3 text-sm text-gray-700 hover:bg-emerald-50 hover:text-emerald-600"><i class="fas fa-image mr-1"></i>Memory</a>
+  </div>
+</div>
+</nav></div>
+<div class="mt-8">
+<div id="3d-models" class="tab-panel active">
+                <div class="model-panel rounded-2xl shadow-lg p-6">
+                    <h2 class="text-2xl font-bold text-gray-800 dark:text-white mb-6">3D Modeling</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- SỬA LỖI: Thay đổi class thành "spline-item" để mở đúng popup -->
+                        <div class="spline-item group relative rounded-lg overflow-hidden shadow-lg border border-gray-200 dark:border-gray-700 cursor-pointer">
+                            <!-- SỬA LỖI: Thay thế đường dẫn cục bộ bằng URL công khai -->
+                            <img class="w-full h-56 object-cover" src="./3D/z6852759642443_89ab237dc1d0a62e8bcf9a8f9d07162b.jpg" alt="Mô hình Spline">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 p-4">
+                                <h3 class="text-lg font-bold text-white">Robot Cat</h3>
+                                <p class="text-sm text-gray-300">Mô hình mẫu từ Công ty AI VIET NAM</p>
+                            </div>
+                            <div class="absolute top-4 right-4 bg-blue-500 text-white text-xs font-bold px-2 py-1 rounded">SPLINE</div>
+                        </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <!-- SỬA LỖI: Thay đổi class thành "spline-item2" để mở đúng popup -->
+                        <div class="spline-item2 group relative rounded-lg overflow-hidden shadow-lg border border-gray-200 dark:border-gray-700 cursor-pointer">
+                            <!-- SỬA LỖI: Thay thế đường dẫn cục bộ bằng URL công khai -->
+                            <img class="w-full h-56 object-cover" src="./3D/z6852762901616_775be953887d46504f8e59d391e8105a.jpg" alt="Mô hình Spline2">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 p-4">
+                                <h3 class="text-lg font-bold text-white">Robot Dog</h3>
+                                <p class="text-sm text-gray-300">Mô hình mẫu từ Công ty AI VIET NAM</p>
+                            </div>
+                            <div class="absolute top-4 right-4 bg-blue-500 text-white text-xs font-bold px-2 py-1 rounded">SPLINE</div>
+                        </div>    
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+</div>
+</div>
+</div>
+<!--PDF-->
+    <!-- ======= Modal Hiển Thị PDF ======= -->
+<div id="pdf-modal" class="fixed inset-0 bg-black bg-opacity-60 hidden items-center justify-center z-50">
+  <div class="bg-white dark:bg-gray-800 rounded-lg w-11/12 md:w-3/4 lg:w-2/3 h-[80vh] p-4 relative">
+    <button id="close-pdf-modal" class="absolute top-2 right-2 text-red-600 text-2xl font-bold">&times;</button>
+    <iframe id="pdf-frame" src="" width="100%" height="100%" class="rounded-lg"></iframe>
+  </div>
+</div>
+
+    <!-- MODALS / POPUPS -->
+    <div id="lightbox-modal" class="modal-hidden fixed inset-0 z-50 flex items-center justify-center p-4"><div class="modal-overlay fixed inset-0 bg-black/80"></div><div class="modal-content relative w-full h-full max-w-4xl max-h-4xl flex items-center justify-center"><img id="lightbox-image" src="" class="max-w-full max-h-full object-contain rounded-lg" alt="Ảnh phóng to"><button id="lightbox-close" class="absolute -top-2 -right-2 md:top-2 md:right-2 text-white bg-black/50 rounded-full w-10 h-10 flex items-center justify-center text-2xl hover:bg-black/80 transition">×</button><button id="lightbox-prev" class="absolute left-0 md:left-4 top-1/2 -translate-y-1/2 text-white bg-black/50 rounded-full w-12 h-12 flex items-center justify-center text-2xl hover:bg-black/80 transition"><i class="fas fa-chevron-left"></i></button><button id="lightbox-next" class="absolute right-0 md:right-4 top-1/2 -translate-y-1/2 text-white bg-black/50 rounded-full w-12 h-12 flex items-center justify-center text-2xl hover:bg-black/80 transition"><i class="fas fa-chevron-right"></i></button></div></div>
+    
+    <div id="video-modal" class="modal-hidden fixed inset-0 z-50 flex items-center justify-center p-4"><div class="modal-overlay fixed inset-0 bg-black/80"></div><div class="modal-content relative w-full max-w-3xl"><button id="video-close" class="absolute -top-10 right-0 text-white text-4xl cursor-pointer">×</button><div id="video-player-container" class="w-full aspect-video bg-black rounded-lg overflow-hidden shadow-lg"></div></div></div>
+
+    <div id="3d-modal" class="modal-hidden fixed inset-0 z-50 flex items-center justify-center p-4"><div class="modal-overlay fixed inset-0 bg-black/80"></div><div class="modal-content relative w-full h-full max-w-4xl max-h-4xl bg-gray-700 rounded-lg overflow-hidden"><div id="3d-viewer-container" class="w-full h-full"><div id="3d-loader" class="absolute inset-0 flex flex-col items-center justify-center bg-gray-700 text-white"><i class="fas fa-spinner fa-spin text-4xl"></i><p class="mt-4">Đang tải mô hình 3D...</p></div></div><button id="3d-close" class="absolute top-2 right-2 text-white bg-black/50 rounded-full w-10 h-10 flex items-center justify-center text-2xl hover:bg-black/80 transition">×</button></div></div>
+
+      <!-- Popup cho Spline Viewer -->
+      <div id="spline-modal" class="modal-hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div class="modal-overlay fixed inset-0 bg-black/80"></div>
+        <div class="modal-content relative w-full h-full max-w-4xl max-h-4xl bg-gray-800 rounded-lg overflow-hidden">
+            <spline-viewer loading-anim-type="spinner" url="https://prod.spline.design/40YuTVcrlJUFA-Se/scene.splinecode"></spline-viewer>
+            <button id="spline-close" class="absolute top-2 right-2 text-white bg-black/50 rounded-full w-10 h-10 flex items-center justify-center text-2xl hover:bg-black/80 transition">×</button>
+        </div>
+    </div>
+      <div id="spline-modal2" class="modal-hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div class="modal-overlay fixed inset-0 bg-black/80"></div>
+        <div class="modal-content relative w-full h-full max-w-4xl max-h-4xl bg-gray-800 rounded-lg overflow-hidden">
+            <spline-viewer loading-anim-type="spinner" url="https://prod.spline.design/Hq-d3E0D7HbhftcZ/scene.splinecode"></spline-viewer>
+            <button id="spline2-close" class="absolute top-2 right-2 text-white bg-black/50 rounded-full w-10 h-10 flex items-center justify-center text-2xl hover:bg-black/80 transition">×</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+    
+    <!-- SCRIPT CHO 3D VIEWER (MODULE) -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module">
+        import * as THREE from 'three';
+        import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const modelModal = document.getElementById('3d-modal');
+            if (!modelModal) return; // Dừng nếu không có modal 3D
+
+            const modelViewerContainer = document.getElementById('3d-viewer-container');
+            const modelLoaderElement = document.getElementById('3d-loader');
+            let scene, camera, renderer, controls, model;
+
+            function init3DScene() {
+                scene = new THREE.Scene();
+                scene.background = new THREE.Color(0x4a5568);
+
+                camera = new THREE.PerspectiveCamera(75, modelViewerContainer.clientWidth / modelViewerContainer.clientHeight, 0.1, 1000);
+                camera.position.z = 5;
+
+                renderer = new THREE.WebGLRenderer({ antialias: true });
+                renderer.setSize(modelViewerContainer.clientWidth, modelViewerContainer.clientHeight);
+                renderer.setPixelRatio(window.devicePixelRatio);
+                modelViewerContainer.appendChild(renderer.domElement);
+                
+                const ambientLight = new THREE.AmbientLight(0xffffff, 1.5);
+                scene.add(ambientLight);
+                const directionalLight = new THREE.DirectionalLight(0xffffff, 2);
+                directionalLight.position.set(5, 10, 7.5);
+                scene.add(directionalLight);
+
+                controls = new OrbitControls(camera, renderer.domElement);
+                controls.enableDamping = true;
+            }
+
+            function loadModel(modelSrc) {
+                if (!scene) init3DScene();
+                
+                modelLoaderElement.classList.remove('hidden');
+
+                if (model) scene.remove(model);
+
+                const loader = new GLTFLoader();
+                loader.load(modelSrc, (gltf) => {
+                    model = gltf.scene;
+                    const box = new THREE.Box3().setFromObject(model);
+                    const center = box.getCenter(new THREE.Vector3());
+                    const size = box.getSize(new THREE.Vector3());
+                    const maxDim = Math.max(size.x, size.y, size.z);
+                    const scale = 3 / maxDim;
+                    model.scale.set(scale, scale, scale);
+                    model.position.sub(center.multiplyScalar(scale));
+                    scene.add(model);
+                    modelLoaderElement.classList.add('hidden');
+                }, undefined, (error) => {
+                    console.error('Lỗi tải mô hình 3D:', error);
+                    modelLoaderElement.innerHTML = '<p class="text-red-500">Lỗi khi tải mô hình.</p>';
+                });
+            }
+
+            function animate() {
+                if (modelModal.classList.contains('modal-hidden')) return;
+                requestAnimationFrame(animate);
+                controls.update();
+                renderer.render(scene, camera);
+            }
+            
+            function onWindowResize() {
+                if(camera && renderer) {
+                    camera.aspect = modelViewerContainer.clientWidth / modelViewerContainer.clientHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(modelViewerContainer.clientWidth, modelViewerContainer.clientHeight);
+                }
+            }
+            window.addEventListener('resize', onWindowResize);
+
+            document.querySelectorAll('.model-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    const modelSrc = item.dataset.modelSrc;
+                    modelModal.classList.remove('modal-hidden');
+                    loadModel(modelSrc);
+                    animate();
+                });
+            });
+            
+            function close3DModal() {
+                modelModal.classList.add('modal-hidden');
+                if (model) scene.remove(model);
+            }
+
+            document.getElementById('3d-close').addEventListener('click', close3DModal);
+            modelModal.querySelector('.modal-overlay').addEventListener('click', close3DModal);
+        });
+    </script>
+    
+</body>
+</html>
+</body>
+</html>
